@@ -30,15 +30,62 @@ I work at the intersection of capital markets, technology, application support, 
 
 ## 🛠️ Tech Stack & Domains
 
-| Domain | Technologies / Capabilities |
-|---|---|
-| Capital Markets | Tradex, Geneva, GBS, ETS, CRD, Alphafuse, NBL |
-| Data & Databases | SQL, stored procedures, data reconciliation, troubleshooting |
-| BI & Reporting | SSRS, Power BI, Power Query, Excel, operational reports |
-| Automation & AI | Python, workflow automation, generative AI, prompt engineering, LLM exploration |
-| Web Development | WordPress, WooCommerce, PHP, HTML, CSS, JavaScript |
-| Application Operations | Production support, batch jobs, interface monitoring, application and cluster health |
-| Infrastructure & Resilience | Server maintenance, patch validation, disaster recovery exercises |
+
+## 🛠️ Tech Stack
+
+### 📈 Capital Markets & Enterprise Applications
+
+![Tradex](https://img.shields.io/badge/Tradex-Capital%20Markets-1C3C3C?style=for-the-badge)
+![Geneva](https://img.shields.io/badge/Geneva-Advent-0052CC?style=for-the-badge)
+![GBS](https://img.shields.io/badge/GBS-Integration-6DB33F?style=for-the-badge)
+![CRD](https://img.shields.io/badge/CRD-Capital%20Markets-8A2BE2?style=for-the-badge)
+![ETS](https://img.shields.io/badge/ETS-Enterprise-FF6B35?style=for-the-badge)
+![IBM MQ](https://img.shields.io/badge/IBM%20MQ-Messaging-052FAD?style=for-the-badge)
+
+### 🗄️ SQL & Databases
+
+![Microsoft SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SSMS](https://img.shields.io/badge/SSMS-Database%20Management-0078D4?style=for-the-badge)
+![Stored Procedures](https://img.shields.io/badge/Stored%20Procedures-SQL-6DB33F?style=for-the-badge)
+
+### 📊 BI & Reporting
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![SSRS](https://img.shields.io/badge/SSRS-Reporting-CC2927?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power Query](https://img.shields.io/badge/Power%20Query-742774?style=for-the-badge)
+![DAX](https://img.shields.io/badge/DAX-Data%20Analytics-0078D4?style=for-the-badge)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+
+### 🤖 AI, Automation & Python
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-00C9A7?style=for-the-badge)
+![LLM](https://img.shields.io/badge/LLM%20Applications-7B2FBE?style=for-the-badge)
+![AI Automation](https://img.shields.io/badge/AI%20Automation-FF6B35?style=for-the-badge)
+
+### 🌐 Web & Application Development
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
+
+### 🖥️ Infrastructure & DevOps
+
+![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![IIS](https://img.shields.io/badge/IIS-0078D4?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+---
+
 
 ---
 
