@@ -30,9 +30,6 @@ I work at the intersection of capital markets, technology, application support, 
 
 ## 🛠️ Tech Stack & Domains
 
-
-## 🛠️ Tech Stack
-
 ### 📈 Capital Markets & Enterprise Applications
 
 ![Tradex](https://img.shields.io/badge/Tradex-Capital%20Markets-1C3C3C?style=for-the-badge)
